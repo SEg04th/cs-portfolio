@@ -76,12 +76,16 @@ Overall, this course helped me understand why testing should be part of the enti
 
 ## CS 305 Reflection
 
-The projects in this course focused on software security and protecting sensitive information. I worked with Artemis Financial to identify vulnerabilities and improve the security of its software application.
+Artemis Financial is a financial services company that needed help securing its software and protecting sensitive customer information. My goal was to identify security vulnerabilities and improve the overall security of its application.
 
-I learned that secure software is important because vulnerabilities can expose customer information and cause financial damage. I used OWASP Dependency Check to identify potential vulnerabilities and implemented SHA-256 checksum verification and HTTPS to improve security.
+I think I did well identifying potential vulnerabilities and finding ways to improve security. Secure coding is important because it helps protect customer information, prevents financial losses and maintains customer trust.
 
-The most challenging part was working through dependency issues and configuring the security certificate. I was able to troubleshoot these issues on my Mac and successfully run the application and functional tests.
+The most challenging part was working through dependency issues and getting the security tools to run properly on my Mac. This helped me better understand how software dependencies can introduce security risks.
 
-To make sure the software was functional and secure, I tested the application after making changes and reviewed the dependency report. Both functional tests passed, although some dependency vulnerabilities still needed further review.
+I increased the layers of security by implementing SHA-256 checksum verification, generating a security certificate and configuring HTTPS. In future projects, I would use OWASP Dependency Check and review vulnerability severity to determine which issues should be addressed first.
 
-Overall, this course helped me understand why security needs to be considered throughout the development process. I can use these skills in future projects to identify vulnerabilities, protect sensitive information and develop more secure applications.
+After refactoring the code, I ran functional tests and another dependency scan. Both functional tests passed and the application successfully ran over HTTPS. The dependency scan identified remaining vulnerabilities that needed further review. Without a comparable baseline scan, I could not confirm whether any new vulnerabilities were introduced.
+
+The tools I found most helpful were Java, Maven, OWASP Dependency Check and Keytool. These are tools I could use in future assignments and professional projects.
+
+I would show future employers my Practices for Secure Software Report because it demonstrates my ability to identify security risks, implement security improvements, troubleshoot issues and document testing results.
