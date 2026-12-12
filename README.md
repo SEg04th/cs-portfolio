@@ -73,3 +73,15 @@ When interpreting user needs, I try to break the requirements into smaller tasks
 My approach to designing software is to keep the code organized, simple, and easy to maintain. I start by reviewing the requirements, building the main functions, and testing each part as I go. Using separate classes for the services and their tests helped keep everything organized and made it easier to find problems.
 
 Overall, this course helped me understand why testing should be part of the entire development process rather than something done at the end. I also learned that automated testing saves time, but it still requires careful planning and human review to make sure the right things are being tested.
+
+## CS 305 Reflection
+
+The projects in this course focused on software security and protecting sensitive information. I worked with Artemis Financial to identify vulnerabilities and improve the security of its software application.
+
+I learned that secure software is important because vulnerabilities can expose customer information and cause financial damage. I used OWASP Dependency Check to identify potential vulnerabilities and implemented SHA-256 checksum verification and HTTPS to improve security.
+
+The most challenging part was working through dependency issues and configuring the security certificate. I was able to troubleshoot these issues on my Mac and successfully run the application and functional tests.
+
+To make sure the software was functional and secure, I tested the application after making changes and reviewed the dependency report. Both functional tests passed, although some dependency vulnerabilities still needed further review.
+
+Overall, this course helped me understand why security needs to be considered throughout the development process. I can use these skills in future projects to identify vulnerabilities, protect sensitive information and develop more secure applications.
