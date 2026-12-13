@@ -89,3 +89,19 @@ After refactoring the code, I ran functional tests and another dependency scan. 
 The tools I found most helpful were Java, Maven, OWASP Dependency Check and Keytool. These are tools I could use in future assignments and professional projects.
 
 I would show future employers my Practices for Secure Software Report because it demonstrates my ability to identify security risks, implement security improvements, troubleshoot issues and document testing results.
+
+## CS 330 Reflection
+
+For this project, I created a 3D scene based on a photo of my desk. The scene includes a coffee mug, a book, a pen, and a small ball. My goal was to use basic shapes, textures, and lighting to create a recognizable version of the photo.
+
+I think I did well breaking the objects down into basic shapes. For example, the mug uses a tapered cylinder for the body and a torus for the handle. This helped me see how simple shapes can be combined to create a more complex object.
+
+The most challenging part was getting the scene to work across different environments and understanding how the project files and shared libraries fit together. This helped me learn why testing and checking dependencies matter.
+
+I added textures to the mug, book, and desk mat, along with two lights to make the objects easier to see. I also added keyboard and mouse controls so the user can move around the scene and switch between perspective and orthographic views.
+
+I used Muse to test the scene, textures, lighting, and camera controls. The scene ran in Muse with substitute course framework files. The Windows Visual Studio build with the original course files was not verified during that test.
+
+The tools I used included C++, OpenGL, Visual Studio project files, and Muse. I also used generative AI to help develop and review the code. In future projects, I can use the same approach of breaking a larger problem into smaller pieces and testing each part along the way.
+
+I would show future employers this project because it demonstrates my experience working with 3D objects, user input, and graphics programming.
