@@ -1,0 +1,373 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Assignment Information</title>
+
+  <!-- HTML RUBRIC TEMPLATE -->
+
+  <!-- Bootstrap Grid -->
+  <link rel="stylesheet" href="/shared/custom_html/shared/bootstrap/4.0.0/css/bootstrap.min.css">
+
+  <!--globalCampus.css containing typography standards -->
+  <link rel="stylesheet" href="/shared/HTML-Template-Library/GC Core Paced/module_templates/../assets/css/main.min.css">
+  <style>
+    h2 {
+      margin-bottom: 0;
+    }
+    p {
+      margin-top: 0;
+    }
+
+    #rubric-responsive table {
+      margin-left: auto;
+      margin-right: auto;
+      border-collapse: collapse;
+      max-width: 1080px;
+      width: 100%;
+      table-layout: fixed;
+    }
+
+    #rubric-responsive thead th:first-child {
+      width: 17%;
+    }
+    #rubric-responsive thead th:last-child {
+      width: 10%;
+    }
+
+    #rubric-responsive th,
+    #rubric-responsive td,
+    #rubric-responsive tbody > tr > :nth-child(1) {
+      border: 1px solid black;
+      padding: 7px;
+    }
+
+    #rubric-responsive th,
+    #rubric-responsive tbody > tr > :nth-child(1) {
+      background-color: #f5f5f5;
+    }
+
+#rubric-responsive th {text-align: center;
+                      }
+    #rubric-responsive td,
+    #rubric-responsive tbody > tr > :nth-child(1) {
+      vertical-align: text-top;
+    }
+
+    /* Center data in "Value" column */
+    #rubric-responsive tbody > tr > :last-child {
+      text-align: center;
+    }
+
+    /* Style first column like header row in case <th> isn't used */
+    #rubric-responsive tbody > tr > :nth-child(1) {
+      font-weight: bold;
+      text-align: center;
+    }
+
+/* right align total: text */
+      #rubric-responsive tbody > tr:last-child > :nth-child(1) {
+        font-weight: bold;
+        text-align: right;
+}
+
+    @media only screen and (max-width: 800px) {
+
+      /* Display table elements as block */
+      #rubric-responsive table,
+      #rubric-responsive thead,
+      #rubric-responsive tbody,
+      #rubric-responsive th,
+      #rubric-responsive td,
+      #rubric-responsive tr,
+      #rubric-responsive tfoot {
+        display: block;
+      }
+
+      #rubric-responsive caption {
+        display: inline-block;
+        margin: 0px auto;
+      }
+
+      /* Remove border from table and center it on screen */
+      #rubric-responsive table {
+        border: none;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 20px;
+      }
+
+
+    /* Hide table headers (but not display: none; (for accessibility) */
+      #rubric-responsive thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+      }
+
+      /* Style responsive table rows */
+      #rubric-responsive tr {
+        border: 1px solid #ccc;
+      }
+
+      /* Style responsive table cells */
+      #rubric-responsive td {
+        border: none;
+        border-bottom: 1px solid #eee;
+      }
+
+      #rubric-responsive td:before {
+      /* Bring "data-title" attribute into table cells */
+        content: attr(data-attr);
+      /* display it as inline block so it doesn't interfere with <td> */
+        display: inline-block;
+      /* make it take up it's entire "row" */
+        width: 100%;
+      /* bold font so it looks like a th */
+        font-weight: bold;
+      }
+
+  /* Remove "data-title" attribute from first child <td> cells */
+  /* this removes "Criteria" from the Total row, and will remove criteria from any <td> cells that should be <th> */
+      #rubric-responsive tbody>tr>td:first-child:before {
+          content: none;
+      }
+
+      /* Center data in "Value" column */
+      #rubric-responsive tbody > tr > :last-child {
+        text-align: left;
+      }
+
+      /* Don't display "100%" cell */
+      #rubric-responsive tr:last-child td:last-of-type {
+        display: none;
+      }
+
+      /* Add "100%" after Total:  */
+      #rubric-responsive
+        tr:last-child
+        td:first-of-type::after {
+        content: " 100%";
+      }
+      /* remove padding from last row */
+      #rubric-responsive tr:last-child > td {
+        padding: 7px;
+      }
+    }
+
+    /* Print Styles*/
+    @media print {
+      @page {
+        size: landscape;
+      }
+
+      span.rsbtn_text {
+        display: none !important;
+      }
+
+      p,
+      ul,
+      ol,
+      li,
+      table,
+      thead,
+      tbody,
+      th,
+      td,
+      tr,
+      tfoot {
+        font-size: 12px;
+      }
+
+      h1,
+      h2 {
+        font-size: 90%;
+      }
+
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-size: 80%;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p {
+        margin-bottom: 5px;
+        margin-top: 0px;
+      }
+
+      ul,
+      ol {
+        margin-bottom: 5px;
+        margin-top: 0px;
+      }
+
+      .d-print-none {
+        display: none;
+      }
+
+      .d-print-block {
+        display: block;
+      }
+    }
+  </style> 
+     
+  <style>
+    img {
+      float: right;
+      margin-left: 20px;
+      width: 38vw;
+    }
+@media only screen and (max-width: 800px) {
+    img {
+      float:none;
+      align: center;
+      width:100vw;
+      display: block; 
+      margin-left: auto; 
+      margin-right: auto;
+    }
+  </style>
+  </head><body><h1>CS 330 Module Eight Assignment Guidelines and Rubric</h1>
+<!--Begin copy to add more sections. Use appropriate heading tags for subsections-->
+<h2>Overview</h2>
+<p>During this assignment, you will bring together your knowledge from the previous weeks and build on it to create an engaging, collision-based 2D animation. There are many different kinds of choices you may make with this work, so take time to explore your options before getting started. You should not feel limited by the possibilities provided here. Feel free to try out new and different ideas as you create!</p>
+<h2>Directions</h2>
+<p>Before you begin, review the module resources for this week. Then, if you have not done so already, download the CS330Content ZIP file and extract the contents to the C drive on your system. If you are using the Virtual Lab, the CS330Content folder will already be on the desktop.</p>
+<p>Once you understand the content for this week, you will begin the assignment by opening the Visual Studio solution (SLN) file. The file is located in the CS330Content/Projects/8-2_Assignment folder. If the solution file is opened correctly, the Visual Studio application will automatically launch. Be sure that you are using the 2022 version of Visual Studio to complete the assignments and milestones in this course. Issues may occur if you use a different version. </p>
+<p>Specifically, you must address the following rubric criteria:</p>
+<ul>
+<li><strong>Arrange the bricks into an organizational structure that promotes engagement with the animation</strong>. The goal is to create a layout that is visually unique or compelling. Your layout should also include a style of bricks that makes the animation more interesting to watch. Here are some options to consider. You can also try an idea of your own.
+<ul>
+<li>Add texture or color to the different kinds of bricks.</li>
+<li>Change the sizes of the bricks.</li>
+<li>Add a manually controlled paddle to the bottom of the screen, using the brick item as a base.</li>
+</ul>
+</li>
+<li><strong>Apply physics laws to the circles</strong>. When a circle hits one side of the screen, the circle’s progress should change in some way. Before hitting the side of the screen, the circles move at a constant speed and have randomized movement. Once the circles bounce off one edge of the screen, you can change them to make the animation more engaging. Here are some options to consider. You can also try an idea of your own.
+<ul>
+<li>Change the speed of the circle.</li>
+<li>Change the angle of trajectory so the circle follows physics laws instead of taking a randomized pattern. Changing the angle of trajectory means the circle would continue in the direction it was heading rather than moving backward.&nbsp;</li>
+<li>Add friction to specific surfaces. Adding friction would affect the circle and slow its progress after it collided with the surface.</li>
+</ul>
+</li>
+<li><strong>Alter the state of the bricks upon collision</strong>. You need a code for something to happen when a circle collides with a brick. This means updating the code to alter the state of the bricks on collision. Here are some options to consider. You can also try an idea of your own.
+<ul>
+<li>Require the brick to take a certain number of hits before it disappears.</li>
+<li>Change the color or texture of the brick when it is hit.</li>
+<li>Combine the previous two options. Make the brick change its texture each time it is hit until it disappears. For example, you may choose to add cracks to the texture of the brick until it is destroyed.&nbsp;</li>
+</ul>
+</li>
+<li><strong>Alter the state of the circles on collision</strong>. &nbsp;You need a code for something to happen when a circle collides with another circle. This means updating the code to alter the state of the circles on collision. Here are some options to consider. You can also try an idea of your own.
+<ul>
+<li>The two circles combine to become one larger circle.</li>
+<li>The circles change their color or texture.</li>
+<li>Both circles disappear once hit.</li>
+<li>The circles spawn multiple smaller circles.</li>
+</ul>
+</li>
+<li><strong>Explain the changes you made to the code</strong>. Discuss the work you completed by focusing on the different tactics you used to create a fully realized 2D animation. What were the changes you chose to make? What was your intent behind them? How did you approach coding to successfully create this outcome?</li>
+<li><strong>Create code that follows a logical flow without syntax errors</strong>. The code you create needs to be executable. All the code that is included needs to be reached by the execution. You don’t need to write everything as a single function. Your work should be well modularized.</li>
+<li><strong>Apply coding best practices in your creations</strong>. Pay particular attention to the way you format and comment your code. Program code should be easy to read and follow industry-standard code formatting practices, such as indentation and spacing. The source code should be brief and clear. Use descriptive comments.</li>
+</ul>
+<p><strong>Note:</strong> If you’re unable to access the software used for this assignment, you may use the Codio virtual desktop to complete this activity. Access this resource in the Optional Codio Virtual Desktop section of the <span style="text-decoration: underline;"> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=2445526&amp;type=content&amp;rcode=snhu-136661" target="_blank" rel="noopener">Start Here</a></span> area of your course.</p>
+<!--End copy to add section->
+<!--Do NOT change text for "What to Submit" heading-->
+<h2>What to Submit</h2>
+<p>Submit a 100- to 200-word Microsoft Word document with a 12-point sans serif font such as Calibri or Arial, double spacing, and one-inch margins. Any sources should be cited according to APA style. Include a completed ZIP folder containing all of your code. Your ZIP folder may include one or multiple CPP files and the Visual Studio project files. The ZIP folder must include an EXE file. Your code cannot run without an EXE file. You can check the EXE file as a quick reference on your code’s functionality before you submit it.</p>
+<h2>AI Usage</h2>
+<p>If you use gen AI tools to support your work on this assignment, be sure to follow <a href="https://snhu.ink/StudentGenAIGuide" target="_blank" rel="noopener">these AI usage guidelines</a>. You must acknowledge your use of these tools in your work. Guidelines on how to cite AI tools can be found in <a href=" https://snhu.ink/CitationAndAI" target="_blank" rel="noopener">this Shapiro Library guide</a>.</p>
+<h2 style="text-align: center;">Module Eight Assignment Rubric</h2>
+<div id="rubric-responsive">
+<table>
+<thead>
+<tr><!--Do NOT change text for "Criteria" column heading-->
+<th class="table-borderless" scope="col">Criteria</th>
+<th scope="col">Exceeds Expectations (100%)</th>
+<th scope="col">Meets Expectations (85%)</th>
+<th scope="col">Partially Meets Expectations (55%)</th>
+<th scope="col">Does Not Meet Expectations (0%)</th>
+<!--Do NOT change text for "Value" column heading-->
+<th scope="col">Value</th>
+</tr>
+</thead>
+<tbody><!--Begin copy to add ROWS. Update "td data-attr=" to match table headings exactly before copying and pasting.-->
+<tr>
+<th scope="row">Brick Arrangement</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include completing a particularly complex arrangement of the bricks, adding texture, or creating a paddle</td>
+<td data-attr="Meets Expectations (85%)">Arranges bricks into an organizational structure that promotes engagement with the animation</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include moving, adding, and otherwise altering the existing bricks at an appropriate level of complexity</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">15</td>
+</tr>
+<tr>
+<th scope="row">Physics Laws</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include creating a particularly complex combination of physics laws</td>
+<td data-attr="Meets Expectations (85%)">Applies physics laws to the circles</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include applying physics laws to more than just one edge of a screen</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">20</td>
+</tr>
+<tr>
+<th scope="row">Brick Collision</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include creating particularly complex brick collision rules such as changing the color or texture over multiple hits</td>
+<td data-attr="Meets Expectations (85%)">Alters the state of the bricks on collision</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include alternating the state of all bricks at an appropriate level of complexity</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">20</td>
+</tr>
+<tr>
+<th scope="row">Circle Collision</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include creating particularly complex rules for circle collision</td>
+<td data-attr="Meets Expectations (85%)">Alters the state of the circles on collision</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include altering the state of all circles at an appropriate level of complexity</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">20</td>
+</tr>
+<tr>
+<th scope="row">Code Changes</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include writing a particularly clear explanation that discusses an overall approach to coding strategies</td>
+<td data-attr="Meets Expectations (85%)">Explains the changes that were made to the code</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include fully explaining all intended changes to the code or adding specific references to the code that was used</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">10</td>
+</tr>
+<tr>
+<th scope="row">Logic</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include creating code that is particularly well modularized and logical</td>
+<td data-attr="Meets Expectations (85%)">Creates code that follows a logical flow without syntax errors</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include ensuring there are no errors once code is compiled, ensuring the code is executable, or ensuring the flow of the execution reaches all of the code</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">5</td>
+</tr>
+<tr>
+<th scope="row">Best Practices</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations in an exceptionally clear, insightful, sophisticated, or creative manner; areas demonstrating exceeds expectations work may include creating code that shows a strong attention to best practices in both formatting and comments</td>
+<td data-attr="Meets Expectations (85%)">Applies coding best practices in creations</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but with errors or omissions; areas for improvement may include creating code that is easy to follow and is commented appropriately</td>
+<td data-attr="Does Not Meet Expectations (0%)">Does not attempt criterion</td>
+<td data-attr="Value">5</td>
+</tr>
+<tr>
+<th scope="row">Clear Communication</th>
+<td data-attr="Exceeds Expectations (100%)">Exceeds expectations with an intentional use of language that promotes a thorough understanding</td>
+<td data-attr="Meets Expectations (85%)">Consistently and effectively communicates in an organized way to a specific audience</td>
+<td data-attr="Partially Meets Expectations (55%)">Shows progress toward meeting expectations, but communication is inconsistent or ineffective in a way that negatively impacts understanding</td>
+<td data-attr="Does Not Meet Expectations (0%)">Shows no evidence of consistent, effective, or organized communication</td>
+<td data-attr="Value">5</td>
+</tr>
+<!--End copy to add ROWS--><!--Paste additional ROWS here.-->
+<tr><!--Update "colspan" if columns are removed. Number should equal 1 less than total number of columns.-->
+<td colspan="5" style="text-align: right;">Total:</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+</div></body></html>
